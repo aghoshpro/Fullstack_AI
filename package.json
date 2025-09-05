@@ -2,7 +2,7 @@
   "name": "langchainjs",
   "version": "1.0.0",
   "description": "This repository contains a series of example scripts showcasing the usage of Langchain, a JavaScript library for creating conversational AI applications.",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js"
@@ -12,15 +12,15 @@
   "module": "nodenext",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Coding-Crashkurse/LangChain-JS-Full-Course.git"
+    "url": "git+https://github.com/aghoshpro/Fullstack_AI.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/Coding-Crashkurse/LangChain-JS-Full-Course/issues"
+    "url": "https://github.com/aghoshpro/Fullstack_AI.git"
   },
-  "homepage": "https://github.com/Coding-Crashkurse/LangChain-JS-Full-Course#readme",
+  "homepage": "https://github.com/aghoshpro/Fullstack_AI#readme",
   "dependencies": {
     "@supabase/supabase-js": "^2.57.2",
     "cors": "^2.8.5",
